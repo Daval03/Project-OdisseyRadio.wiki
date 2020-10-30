@@ -12,6 +12,6 @@ Estudiantes:
 
 Aldo Cambronero Ureña – 2018099813
 
-Gretchell Ochoa - 2016081584
+Gretchell Ochoa Quintero - 2016081584
 
 II Semestre 2020
