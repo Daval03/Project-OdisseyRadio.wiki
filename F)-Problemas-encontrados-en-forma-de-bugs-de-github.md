@@ -1,0 +1,1 @@
+__*Mal manejo del csv*__: Cuando se pide la información al csv, a veces no devuelve toda la información que se le pide. 
