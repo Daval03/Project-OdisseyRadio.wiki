@@ -1,1 +1,1 @@
-![](https://lucid.app/lucidchart/47b17fec-155d-4ba4-81bf-1734643721e9/edit?beaconFlowId=1E2970A3C044033B&page=0_0#?folder_id=home&browser=icon)
+![](https://github.com/Daval03/golang-pokemon-api/blob/master/database/Progra%201.png)
